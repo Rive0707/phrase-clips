@@ -1,0 +1,752 @@
+[
+ {
+  "jp": "ご予約はありますか？",
+  "en": "Do you have an appointment?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "お名前お願いします。",
+  "en": "Your name, please?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "こちらへどうぞ。",
+  "en": "This way, please.",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "今日のカットはどうしますか？",
+  "en": "How do you want your cut today?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "確認ですが、今日はカラーとカットとトリートメントですね？",
+  "en": "Today is color, cut, and treatment, right?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "アレルギーはありますか？",
+  "en": "Do you have any allergies?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "どこで知りましたか？",
+  "en": "How did you hear about us?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "お待たせしました。大丈夫ですか？",
+  "en": "Sorry to keep you waiting. Is this okay?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "シャンプーします。",
+  "en": "I'll shampoo your hair.",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "お湯加減いかがですか？",
+  "en": "Is the water okay? Not too hot?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "起こしますね。",
+  "en": "I'll put your chair up.",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "お席へお願いします。",
+  "en": "Let's go back to your chair.",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "この後どこか行きますか？",
+  "en": "Are you going anywhere after this?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "カードで払えますか？（お客さんが言う）",
+  "en": "Can I pay by card?",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "今日は予約がいっぱいです。",
+  "en": "We're fully booked today.",
+  "tag": "Day 1"
+ },
+ {
+  "jp": "どのぐらい短くしますか？",
+  "en": "How short do you want to go?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "長さは同じぐらいでいいですか？",
+  "en": "Keep the same length?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "これぐらいの長さで大丈夫ですか？",
+  "en": "Is this length okay?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "ボリュームを減らしますか？",
+  "en": "Do you want less volume?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "量が多いので、少しすくと楽になります。",
+  "en": "Your hair is thick. If I thin it out a bit, it's easier to style.",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "前髪は写真みたいにしますか？",
+  "en": "Do you want your bangs like the photo?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "ドライヤーを使わないなら前髪はおすすめしません。",
+  "en": "If you don't use a dryer, I don't recommend bangs.",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "前髪は割れやすいです。",
+  "en": "Your bangs split easily.",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "肩の長さだと外に跳ねます。",
+  "en": "At shoulder length, it flips out.",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "レイヤーで動きを出しますか？",
+  "en": "Do you want layers for more movement?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "バタフライレイヤーはドライヤーが必要です。それでもいいですか？",
+  "en": "Butterfly layers need blow-drying. Is that okay?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "伸ばしていますか？",
+  "en": "Are you growing your hair out?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "前回のカットはいつですか？",
+  "en": "When was your last haircut?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "一度乾かしてから調整します。",
+  "en": "I'll dry it first, then fix the cut.",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "ワックスを使うと格好よくなります。使えますか？",
+  "en": "Wax makes it look cooler. Can you use wax?",
+  "tag": "Day 2"
+ },
+ {
+  "jp": "今日の色は決まっていますか？",
+  "en": "Do you have a color in mind today?",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "白髪を隠したいですか？",
+  "en": "Do you want to hide your gray hair?",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "その色にはブリーチが必要です。",
+  "en": "To get that color, you'll need bleach.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "ブリーチなしだと今とあまり変わりません。",
+  "en": "Without bleach, it won't change much.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "黒染めの後は写真ぐらい明るくなるか分かりません。",
+  "en": "After black dye, it may not get as bright as the photo.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "根元と毛先で色の差が出ます。大丈夫ですか？",
+  "en": "The roots and ends will be different colors. Is that okay?",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "ハイライトを目立たせたいなら全体を暗くするといいです。",
+  "en": "If the base is darker, the highlights stand out more.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "青は色落ちが早いです。赤紫は持ちがいいです。",
+  "en": "Blue fades fast. Red-violet lasts longer.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "赤は白いタオルに色移りするかもしれません。気をつけてください。",
+  "en": "Red can stain white towels. Please be careful.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "根元は2か月ぐらいで気になります。",
+  "en": "You'll see your roots in about two months.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "暗い髪には青系の紫は入りにくいです。",
+  "en": "Blue-purple doesn't show well on dark hair.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "明るさは同じぐらいで、おすすめの色にします。",
+  "en": "I'll keep the same brightness and use a color I recommend.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "何か提案はありますか？（お客さんが言う）",
+  "en": "Do you have any suggestions?",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "何をおすすめしますか？（お客さんが言う）",
+  "en": "What do you recommend?",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "任せます。（お客さんが言う）",
+  "en": "Up to you. I trust you.",
+  "tag": "Day 3"
+ },
+ {
+  "jp": "縮毛矯正とカラーは同じ日にしない方がいいです。",
+  "en": "Don't do straight perm and color on the same day. It's better that way.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "カラーは2日後ぐらいからできます。",
+  "en": "You can color it after about two days.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "根元だけにしますか、全体にしますか？",
+  "en": "Roots only, or the whole head?",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "毛先はまっすぐなので、根元だけでいいと思います。",
+  "en": "The ends are still straight, so roots only is enough.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "ブリーチ部分は縮毛矯正がかかりにくいです。",
+  "en": "Straight perm doesn't work well on bleached hair.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "切れる危険があります。おすすめしません。",
+  "en": "Your hair might break. I don't recommend it.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "完全にまっすぐにはならないかもしれません。",
+  "en": "It may not get fully straight.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "明日まで洗わないでください。",
+  "en": "Please don't wash your hair until tomorrow.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "洗ったらドライヤーでしっかり乾かしてください。",
+  "en": "After washing, dry it well with a dryer.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "乾かさないとクセが戻るかもしれません。",
+  "en": "If you don't dry it, the wave may come back.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "ダメージが気になるならトリートメントがおすすめです。",
+  "en": "If you're worried about damage, I recommend a treatment.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "1回では完全には直りません。月1回ぐらい来てください。",
+  "en": "One time won't fix it fully. Come once a month.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "パーマはブリーチのせいでかかりにくいです。",
+  "en": "Perm doesn't work well on bleached hair.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "写真と同じにするならパーマがおすすめです。",
+  "en": "To look like the photo, I recommend a perm.",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "どうしますか？",
+  "en": "What do you want to do?",
+  "tag": "Day 4"
+ },
+ {
+  "jp": "そうなんや。",
+  "en": "Oh, really?",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "確かに。",
+  "en": "That's true.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "まじかよ。",
+  "en": "Seriously?",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "すごい。",
+  "en": "That's amazing.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "怖い。",
+  "en": "That's scary.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "可哀想。",
+  "en": "Poor thing.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "仕方ない。",
+  "en": "It can't be helped.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "わからん。",
+  "en": "I'm not sure.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "大丈夫やろ。",
+  "en": "It should be fine.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "やばい。",
+  "en": "That's crazy.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "おもろい。",
+  "en": "That's funny.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "残念やな。",
+  "en": "That's a shame.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "気になる。",
+  "en": "I'm curious.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "楽しみやな。",
+  "en": "I'm looking forward to it.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "困るな。",
+  "en": "That's a problem.",
+  "tag": "Day 5"
+ },
+ {
+  "jp": "〜と思う。",
+  "en": "I think ~.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "〜気がする。",
+  "en": "I feel like ~.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "〜みたいやな。",
+  "en": "It looks like ~.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "〜らしい。",
+  "en": "I heard ~.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "〜かもしれやん。",
+  "en": "It might be ~.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "多分そうやろ。",
+  "en": "Probably.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "違うと思う。",
+  "en": "I don't think so.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "〜しやなあかん。",
+  "en": "I have to ~.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "〜したい。",
+  "en": "I want to ~.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "〜したことある？",
+  "en": "Have you ever ~?",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "〜したことない。",
+  "en": "I've never ~.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "高い。",
+  "en": "That's expensive.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "大変そう。",
+  "en": "That sounds tough.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "楽しそう。",
+  "en": "That sounds fun.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "本当かな。",
+  "en": "I wonder if that's true.",
+  "tag": "Day 6"
+ },
+ {
+  "jp": "どうやった？",
+  "en": "How was it?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "いくらやった？",
+  "en": "How much was it?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "知ってる？",
+  "en": "Do you know it?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "見た？",
+  "en": "Did you see it?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "大丈夫？",
+  "en": "Are you okay?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "本当？",
+  "en": "Really?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "できる？",
+  "en": "Can you do it?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "行きたい？",
+  "en": "Do you want to go?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "確認します。",
+  "en": "I'll check.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "聞いてみます。",
+  "en": "I'll ask.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "伝えます。",
+  "en": "I'll tell them.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "やってみます。",
+  "en": "I'll try.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "考えてみます。",
+  "en": "I'll think about it.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "ありがとう。助かる。",
+  "en": "Thanks. That helps a lot.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "気をつけて。",
+  "en": "Be careful. / Take care.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "トリートメントしたのでサラサラになりました。触ってみてください。",
+  "en": "Your hair is smooth now. Please touch it.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "今日はこのシャンプーを使いました。",
+  "en": "I used this shampoo today.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "ダメージを直してくれるのでホームケアとしてもおすすめです。",
+  "en": "It fixes damage, so it's good for home care too.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "トリートメントの持ちを良くしてくれます。",
+  "en": "It makes the treatment last longer.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "トリートメントは1ヶ月から1ヶ月半に一度するとずっとサラサラなのでおすすめです。",
+  "en": "Get a treatment every month, and your hair stays smooth.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "髪の毛のダメージや乾燥は気になりますか？",
+  "en": "Are you worried about damage or dry hair?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "この中だとどれが気になるとかありますか？",
+  "en": "Is there anything here that bothers you?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "クリスマスの予定はありますか？",
+  "en": "Do you have any plans for Christmas?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "髪の毛が多くて困ってますか？",
+  "en": "Is your thick hair hard to manage?",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "毛量が多いのですいたほうが扱いやすくなると思います。",
+  "en": "Your hair is thick. Thinning it out makes it easier to manage.",
+  "tag": "Day 7"
+ },
+ {
+  "jp": "今日は予約が入っているので、少しお待ちいただけますか？",
+  "en": "We have an appointment coming. Could you wait a little?",
+  "tag": "言えなかった"
+ },
+ {
+  "jp": "カラーは1時間くらいかかります",
+  "en": "The color takes about an hour.",
+  "tag": "言えなかった"
+ },
+ {
+  "jp": "シャンプー台に移動しましょう",
+  "en": "Let's move to the shampoo area. Please follow me.",
+  "tag": "言えなかった"
+ },
+ {
+  "jp": "セブに来てどれくらいですか？",
+  "en": "How long have you been in Cebu?",
+  "tag": "言えなかった"
+ },
+ {
+  "jp": "今日は仕事が終わったら何をしますか？",
+  "en": "What are you doing after work today?",
+  "tag": "言えなかった"
+ },
+ {
+  "jp": "髪がかなり傷んでいるので、トリートメントをおすすめします",
+  "en": "Your hair is damaged, so I recommend a treatment.",
+  "tag": "言えなかった"
+ },
+ {
+  "jp": "週末は家族と過ごすことが多いです",
+  "en": "I usually spend weekends with my family.",
+  "tag": "言えなかった"
+ },
+ {
+  "jp": "休みの日は普段何をしていますか？",
+  "en": "What do you usually do on your day off?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "昨日は友達とご飯を食べに行きました",
+  "en": "I went out for dinner with my friend yesterday.",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "前髪はもう少し短くしますか？",
+  "en": "Would you like your bangs a little shorter?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "お仕事は何をされていますか？",
+  "en": "What do you do for work?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "今日はお仕事ですか？",
+  "en": "Do you have work today?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "昨日はよく眠れましたか？",
+  "en": "Did you sleep well last night?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "最近忙しいですか？",
+  "en": "Have you been busy lately?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "週末はどこか行きましたか？",
+  "en": "Did you go anywhere on the weekend?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "家族とは一緒に住んでいますか？",
+  "en": "Do you live with your family?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "日本に行ったことはありますか？",
+  "en": "Have you ever been to Japan?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "日本の食べ物は好きですか？",
+  "en": "Do you like Japanese food?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "おすすめのレストランはありますか？",
+  "en": "Do you know any good restaurants around here?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "セブのおすすめの場所はどこですか？",
+  "en": "What places do you recommend in Cebu?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "雨が降りそうですね",
+  "en": "It looks like it's going to rain.",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "今日は暑いですね",
+  "en": "It's hot today, isn't it?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "クリスマスはどう過ごしましたか？",
+  "en": "How did you spend Christmas?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "お正月は家族と過ごしますか？",
+  "en": "Will you spend New Year with your family?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "映画はよく見ますか？",
+  "en": "Do you watch movies often?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "どんな音楽が好きですか？",
+  "en": "What kind of music do you like?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "私もそのバンドが好きです",
+  "en": "I like that band too.",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "それは大変でしたね",
+  "en": "That must have been tough.",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "よかったですね",
+  "en": "That's great to hear.",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "なるほど",
+  "en": "I see.",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "もう少しゆっくり話してもらえますか？",
+  "en": "Can you speak more slowly?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "もう一度言ってもらえますか？",
+  "en": "Can you say that again?",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "英語を勉強中なので、ゆっくりお願いします",
+  "en": "I'm studying English, so please speak slowly.",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "日本語が上手ですね",
+  "en": "Your Japanese is very good.",
+  "tag": "日常会話"
+ },
+ {
+  "jp": "また来てくださいね",
+  "en": "Please come again.",
+  "tag": "日常会話"
+ }
+]

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Phrase Clips</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111827">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:#111827;color:#f9fafb}
+header{padding:14px 16px 8px}h1{font-size:20px;margin:0}
+.sub{color:#9ca3af;font-size:13px;margin-top:4px}
+#playerWrap{position:sticky;top:0;background:#111827;z-index:5;padding:8px 12px;border-bottom:1px solid #374151}
+#now{font-size:15px;font-weight:700;margin:2px 0}
+#nowJp{color:#9ca3af;font-size:13px;margin:0 0 6px}
+#status{color:#fbbf24;font-size:13px;min-height:18px}
+.row{display:flex;gap:8px;padding:10px 12px}
+input{flex:1;padding:12px;border-radius:10px;border:1px solid #374151;background:#1f2937;color:#fff;font-size:16px;min-width:0}
+button{padding:12px 14px;border-radius:10px;border:0;background:#2563eb;color:#fff;font-size:15px;font-weight:700}
+button.ghost{background:#374151}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:0 12px 8px}
+.chip{white-space:nowrap;padding:7px 12px;border-radius:999px;background:#1f2937;color:#d1d5db;font-size:13px;border:1px solid #374151}
+.chip.on{background:#2563eb;color:#fff}
+ul{list-style:none;margin:0;padding:0 12px 90px}
+li{display:flex;gap:10px;align-items:center;background:#1f2937;border-radius:12px;padding:12px;margin:8px 0}
+li .txt{flex:1;min-width:0}.en{font-size:16px;font-weight:600}.jp{color:#9ca3af;font-size:13px;margin-top:2px}
+li.done .en{color:#6ee7b7}
+.play{background:#2563eb;border-radius:50%;width:44px;height:44px;padding:0;font-size:18px;flex:none}
+.share{background:transparent;color:#93c5fd;padding:8px;font-size:13px;flex:none}
+footer{position:fixed;bottom:0;left:0;right:0;background:#0b1220;color:#6b7280;font-size:12px;text-align:center;padding:8px}
+#yg{width:100%}
+</style>
+</head>
+<body>
+<header><h1>Phrase Clips</h1><div class="sub">文をタップすると、本物の会話でその文を言っている場面が流れます</div></header>
+<div id="playerWrap">
+  <p id="now">文を選んでください</p><p id="nowJp"></p>
+  <div id="yg"></div>
+  <div id="status"></div>
+</div>
+<div class="row"><input id="q" placeholder="英語フレーズを入力（例: after work）"><button id="go">検索</button></div>
+<div class="row" style="padding-top:0"><input id="filter" placeholder="一覧を絞り込む（日本語・英語）"><button class="ghost" id="addMine">＋追加</button></div>
+<div class="chips" id="chips"></div>
+<ul id="list"></ul>
+<footer>Phrase Clips v1.0 / 場面: YouGlish（YouTube）</footer>
+<script>
+let widget=null, phrases=[], current=null, tagFilter='すべて';
+const heard=JSON.parse(localStorage.getItem('pc_heard')||'{}');
+const mine=JSON.parse(localStorage.getItem('pc_mine')||'[]');
+const $=id=>document.getElementById(id);
+function onYouglishAPIReady(){
+  widget=new YG.Widget("yg",{width:Math.min(innerWidth-24,640),components:9,
+    events:{onFetchDone:e=>{
+      if(e.totalResult===0){$('status').textContent='この文の場面が見つかりませんでした。短い形で検索してみてください。';}
+      else{$('status').textContent=e.totalResult+'件の場面が見つかりました。次の場面はプレーヤーの矢印で進めます。';
+        if(current){heard[current.en]=1;localStorage.setItem('pc_heard',JSON.stringify(heard));render();}}
+    },onError:e=>{$('status').textContent='読み込みに失敗しました。通信を確認してもう一度タップしてください。';}}});
+}
+function play(p){
+  current=p;$('now').textContent=p.en;$('nowJp').textContent=p.jp||'';
+  $('status').textContent='場面を探しています…';
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(!widget){$('status').textContent='プレーヤーを読み込み中です。少し待ってもう一度タップしてください。';return;}
+  widget.fetch(p.en.replace(/[?.!]+$/,''),'english');
+}
+function share(p){
+  const text=(p.jp?p.jp+'\n':'')+p.en;
+  if(navigator.share){navigator.share({text}).catch(()=>{});}
+  else{navigator.clipboard&&navigator.clipboard.writeText(text);$('status').textContent='コピーしました。AnkiDroidに貼り付けてください。';}
+}
+function render(){
+  const f=$('filter').value.trim().toLowerCase();
+  const all=[...mine,...phrases];
+  $('list').innerHTML='';
+  all.filter(p=>(tagFilter==='すべて'||p.tag===tagFilter)&&(!f||p.en.toLowerCase().includes(f)||(p.jp||'').includes(f)))
+  .forEach(p=>{
+    const li=document.createElement('li');if(heard[p.en])li.className='done';
+    li.innerHTML='<div class="txt"><div class="en"></div><div class="jp"></div></div>';
+    li.querySelector('.en').textContent=(heard[p.en]?'✓ ':'')+p.en;
+    li.querySelector('.jp').textContent=(p.jp||'')+(p.tag?'　['+p.tag+']':'');
+    const b=document.createElement('button');b.className='play';b.textContent='▶';b.onclick=()=>play(p);
+    const s=document.createElement('button');s.className='share';s.textContent='Ankiへ';s.onclick=()=>share(p);
+    li.append(b,s);$('list').append(li);
+  });
+}
+fetch('phrases.json').then(r=>r.json()).then(d=>{
+  phrases=d;
+  const tags=['すべて','自分の文',...new Set(d.map(p=>p.tag))];
+  tags.forEach(t=>{const c=document.createElement('button');c.className='chip'+(t==='すべて'?' on':'');c.textContent=t;
+    c.onclick=()=>{tagFilter=t;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x.textContent===t));render();};
+    $('chips').append(c);});
+  render();
+});
+$('go').onclick=()=>{const v=$('q').value.trim();if(v)play({en:v,jp:'',tag:'検索'});};
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')$('go').click();});
+$('filter').addEventListener('input',render);
+$('addMine').onclick=()=>{
+  const v=$('q').value.trim();if(!v){$('status').textContent='上の欄に英語を入れてから「＋追加」を押してください。';return;}
+  mine.unshift({en:v,jp:'',tag:'自分の文'});localStorage.setItem('pc_mine',JSON.stringify(mine));render();
+  $('status').textContent='一覧に追加しました。';
+};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+<script async src="https://youglish.com/public/emb/widget.js" charset="utf-8"></script>
+</body>
+</html>
